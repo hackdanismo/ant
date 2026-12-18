@@ -31,7 +31,7 @@ ant.extend = function(methods) {
         }
 
         if (typeof method !== 'function') {
-            throw new Error(`Ant: "${name} must be a function.`);
+            throw new Error(`Ant: "${name}" must be a function.`);
         }
     }
 
