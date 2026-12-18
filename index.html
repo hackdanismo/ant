@@ -40,8 +40,18 @@
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
     <script src="src/core.js" defer></script>
+    <script src="src/extensions/ant.caste.js" defer></script>
 </head>
 <body>
+    <main>
+        <h1 class="heading">Heading Example</h1>
+    </main>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        ant(".heading").addClass("test-class");
+    });
+</script>
 
 </body>
 </html>
